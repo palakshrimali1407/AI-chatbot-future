@@ -1,0 +1,10 @@
+flask
+huggingface_hub
+python-dotenv
+openai
+pypdf
+python-docx
+python-pptx
+openpyxl
+opencv-python-headless
+requests
